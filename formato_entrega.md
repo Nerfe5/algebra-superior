@@ -28,4 +28,12 @@
 
 ## 🧮 Particular de esta materia
 
-- Los procedimientos matemáticos deben verse completos, paso a paso, no solo el resultado. *(Por confirmar con la primera consigna si las expresiones se escriben con el editor de ecuaciones de Word o como texto.)*
+- Los procedimientos deben verse completos, paso a paso, no solo el resultado. La consigna permite el editor de ecuaciones de Word o fotos legibles; uso el editor de ecuaciones.
+- **La tarea se entrega sobre el mismo archivo de la consigna** (no en `Formato_TAREA`), porque la rúbrica califica sobre esa estructura: portada, tablas y diagramas para completar.
+
+## 📝 Cómo se entregó la Tarea 1
+
+- Se completó el archivo de la consigna: el diagrama, las tablas y cada ejercicio, con su procedimiento debajo del enunciado.
+- **Portada:** los datos venían en un cuadro de texto que desaparecía al abrir en Word y al exportar a PDF. Se pasaron a párrafos normales a la derecha de la franja verde. Revisar siempre la portada en el PDF final.
+- **Profesor:** si todavía no está asignado, se escribe "Por asignar"; nunca el nombre de la gestora de éxito estudiantil u otro contacto.
+- El PDF se exporta desde Word (Archivo → Exportar → PDF), no desde otro programa, para conservar fuentes y ecuaciones.

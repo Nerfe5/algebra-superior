@@ -14,9 +14,24 @@
 
 ---
 
+## Semana 1 — Números reales
+
+- **Material (21 de diciembre):** revisé la lectura de Stanecka (pp. 5-23), el solucionario, las preguntas frecuentes, la presentación de números reales y los ejercicios de repaso, en los que saqué 6/6. La consigna cita lecturas distintas a las que da el aula (Colombo y CIDEAD); trabajé con las del aula.
+- **Tarea 1 (21-22 de diciembre):**
+  - La armé sobre el mismo archivo de la consigna, con las operaciones en el editor de ecuaciones de Word y una recta numérica como imagen.
+  - Revisé el documento y ajusté distribución, índices y ortografía.
+  - La portada traía los datos en un cuadro de texto que se perdía al abrir en Word y al exportar a PDF, así que los pasé a texto normal.
+  - Como el curso empieza el 4 de enero, todavía no hay profesor asignado (no aparece en Participantes ni en Open Class), así que en ese campo puse "Por asignar".
+  - Entregada el 22 de diciembre.
+- **Puntos extra 1 (22 de diciembre):** cuestionario de activación de la materia con 5 problemas de fracciones: 10/10. La única duda fue de lectura: "3 veces 3/4" es 3 × 3/4 = 9/4, no el número mixto 3 3/4.
+
+---
+
 ## Próximos pasos
 
 - [x] Elegir modalidad de evaluación.
 - [x] Crear el repositorio de la materia.
-- [ ] Revisar el contenido, la introducción y los elementos principales del curso.
-- [ ] Semana 1: documentar el material y preparar la Tarea 1.
+- [x] Revisar el material de la Semana 1.
+- [x] Semana 1: entregar la Tarea 1 y documentarla.
+- [x] Puntos extra 1 de activación.
+- [ ] Semana 2 (inicia el 11 de enero): números complejos y tarea con el Asesor académico virtual.
