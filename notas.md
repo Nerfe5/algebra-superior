@@ -22,8 +22,10 @@
   - Revisé el documento y ajusté distribución, índices y ortografía.
   - La portada traía los datos en un cuadro de texto que se perdía al abrir en Word y al exportar a PDF, así que los pasé a texto normal.
   - Como el curso empieza el 4 de enero, todavía no hay profesor asignado (no aparece en Participantes ni en Open Class), así que en ese campo puse "Por asignar".
+  - Actualización (30 de diciembre): ya aparece el profesor asignado; la Tarea 1 quedó entregada con "Por asignar" y aún no tiene calificación porque el curso inicia el 4 de enero.
   - Entregada el 22 de diciembre.
 - **Puntos extra 1 (22 de diciembre):** cuestionario de activación de la materia con 5 problemas de fracciones: 10/10. La única duda fue de lectura: "3 veces 3/4" es 3 × 3/4 = 9/4, no el número mixto 3 3/4.
+- **Foro de presentación (30 de diciembre):** el profesor abrió la estación de inicio con un video de bienvenida. Participé presentándome y explicando cómo el álgebra superior me ayudará como desarrollador: modelar problemas, elegir bien los tipos de dato y cuidar la precisión de los cálculos.
 
 ---
 

@@ -117,6 +117,15 @@ Cada conjunto nace para resolver una operación que el anterior no podía:
   - En el diagrama del ejercicio 1, naturales y enteros aparecen como círculos separados, aunque ℕ ⊂ ℤ.
   - En las preguntas frecuentes, el problema de la pintura arrastra un redondeo (6.02 litros); el valor exacto es 6 litros, porque 10 ÷ (10/6) = 6.
 
+### 💬 Foro de presentación (estación de inicio)
+
+En el video de bienvenida, el profesor presenta el álgebra como un lenguaje universal de las ciencias y como una forma de pensar: encontrar patrones, modelar fenómenos y predecir, no solo resolver operaciones. Como ejemplo usa el cálculo de la dosis de un fármaco, que debe ser eficaz sin llegar a ser tóxica.
+
+| Pregunta | Mi respuesta |
+|---|---|
+| Preséntate: nombre, país y carrera | México, Ingeniería en Desarrollo de Software, tercer bimestre (después de Introducción a la Programación en C). |
+| ¿De qué manera el álgebra superior te ayudará a ser un profesionista competente? | Programar es traducir un problema real a un modelo que la computadora pueda resolver, y ese modelo casi siempre es algebraico. En C ya lo vi: 8/10 da 0 si ambos son enteros, así que entender los conjuntos numéricos permite escribir programas que calculen bien, no solo que compilen. Un algoritmo es justo eso: encontrar patrones, generalizar con variables y modelar. Y cuando un programa hace cálculos con consecuencias reales, como una dosis, la precisión deja de ser un detalle. |
+
 ### 🏅 Puntos extra 1 (activación de la materia)
 
 Cuestionario autocalificable de 5 preguntas sobre operaciones con fracciones: suma, producto por un entero, resta, división y producto de potencias. Lo resolví antes de iniciar el curso, como actividad de activación de la materia, y obtuve **10/10**.
@@ -138,6 +147,7 @@ Cuestionario autocalificable de 5 preguntas sobre operaciones con fracciones: su
 ## 📝 Seguimiento de entregas (modalidad colaborativa)
 
 - [x] Puntos extra 1 (activación de la materia): 10/10, 22 de diciembre de 2026
+- [x] Foro de presentación (estación de inicio): participación publicada el 30 de diciembre de 2026
 - [x] Semana 1 — Tarea 1 (números reales, 10 ejercicios): entregada el 22 de diciembre de 2026
 - [ ] Semana 2 — Tarea con el Asesor académico virtual
 - [ ] Semana 3 — Tarea 3
